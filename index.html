@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>beetix025</title>
+</head>
+<body>
+
+<iframe src="https://script.google.com/macros/s/AKfycbza69zLIT4L_r1JmVG08G3ca4mnm-peHSU4mYM8QOxawV7jg94_GCOZOU0oFQOpDmNFOA/exec"
+    width="100%"
+    height="100%"
+    allowfullscreen="true"
+    style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; border: none;">
+</iframe>
+
+<script>
+window.onload = function() {
+    document.querySelector("iframe").requestFullscreen().catch((err) => {
+        console.error(`Error attempting to enable full-screen mode: ${err.message}`);
+    });
+};
+</script>
+
+</body>
+</html>
